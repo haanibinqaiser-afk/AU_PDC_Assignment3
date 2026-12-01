@@ -8,5 +8,7 @@ public class PingPong {
         final int LIMIT = 10;
         int[] counter = new int[1];
 
+        if (size != 2) {
+        }
     }
 }
