@@ -12,6 +12,7 @@ public class PingPong {
             if (rank == 0)
                 System.out.println("Run with exactly 2 processes (-np 2)");
             MPI.Finalize();
+            return;
         }
     }
 }
