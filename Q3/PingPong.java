@@ -26,6 +26,7 @@ public class PingPong {
         } else {
             while (true) {
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, 0);
+                counter[0]++;
             }
         }
     }
