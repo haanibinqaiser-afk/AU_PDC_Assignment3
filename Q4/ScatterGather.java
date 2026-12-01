@@ -5,5 +5,7 @@ public class ScatterGather {
         MPI.Init(args);
         int rank = MPI.COMM_WORLD.Rank();
         int size = MPI.COMM_WORLD.Size();
+        final int unitsize = 4;
+
     }
 }
