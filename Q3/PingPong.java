@@ -9,6 +9,8 @@ public class PingPong {
         int[] counter = new int[1];
 
         if (size != 2) {
+            if (rank == 0)
+                System.out.println("Run with exactly 2 processes (-np 2)");
         }
     }
 }
