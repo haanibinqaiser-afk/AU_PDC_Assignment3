@@ -7,5 +7,6 @@ public class ScatterGather {
         int size = MPI.COMM_WORLD.Size();
         final int unitsize = 4;
 
+        int[] sendbuf = new int[unitsize * size];   // 16 integers
     }
 }
