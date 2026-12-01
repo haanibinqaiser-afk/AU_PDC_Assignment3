@@ -12,6 +12,8 @@ public class ScatterGather {
         int[] finalbuf = new int[unitsize * size];  // gathered result at root
 
         if (rank == 0) {
+            for (int i = 0; i < sendbuf.length; i++)
+                sendbuf[i] = i + 1;
         }
     }
 }
