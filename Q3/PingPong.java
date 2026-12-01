@@ -19,6 +19,7 @@ public class PingPong {
             counter[0] = 0;
             while (counter[0] < LIMIT) {
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 1, 0);
+                MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 1, 1);
             }
         }
     }
