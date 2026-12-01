@@ -17,6 +17,8 @@ public class PingPong {
 
         if (rank == 0) {
             counter[0] = 0;
+            while (counter[0] < LIMIT) {
+            }
         }
     }
 }
