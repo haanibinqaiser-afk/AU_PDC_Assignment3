@@ -20,5 +20,6 @@ public class ScatterGather {
         MPI.COMM_WORLD.Scatter(sendbuf, 0, unitsize, MPI.INT,
                                recvbuf, 0, unitsize, MPI.INT, 0);
 
+        System.out.println("Rank " + rank + " received: " + java.util.Arrays.toString(recvbuf));
     }
 }
