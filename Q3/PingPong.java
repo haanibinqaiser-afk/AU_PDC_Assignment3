@@ -22,6 +22,7 @@ public class PingPong {
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 1, 1);
                 System.out.println("Process 0 received counter = " + counter[0]);
             }
+            System.out.println("Process 0: threshold " + LIMIT + " reached, finishing.");
         }
     }
 }
