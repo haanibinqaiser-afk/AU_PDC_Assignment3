@@ -21,5 +21,7 @@ public class ScatterGather {
                                recvbuf, 0, unitsize, MPI.INT, 0);
 
         System.out.println("Rank " + rank + " received: " + java.util.Arrays.toString(recvbuf));
+        for (int i = 0; i < unitsize; i++)
+            recvbuf[i] *= 2;
     }
 }
