@@ -23,6 +23,7 @@ public class PingPong {
                 System.out.println("Process 0 received counter = " + counter[0]);
             }
             System.out.println("Process 0: threshold " + LIMIT + " reached, finishing.");
+        } else {
         }
     }
 }
