@@ -11,5 +11,7 @@ public class ScatterGather {
         int[] recvbuf = new int[unitsize];          // each process's chunk
         int[] finalbuf = new int[unitsize * size];  // gathered result at root
 
+        if (rank == 0) {
+        }
     }
 }
