@@ -5,5 +5,6 @@ public class PingPong {
         MPI.Init(args);
         int rank = MPI.COMM_WORLD.Rank();
         int size = MPI.COMM_WORLD.Size();
+        final int LIMIT = 10;
     }
 }
