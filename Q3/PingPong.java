@@ -15,5 +15,7 @@ public class PingPong {
             return;
         }
 
+        if (rank == 0) {
+        }
     }
 }
