@@ -17,5 +17,8 @@ public class ScatterGather {
             System.out.println("Root original array: " + java.util.Arrays.toString(sendbuf));
         }
 
+        MPI.COMM_WORLD.Scatter(sendbuf, 0, unitsize, MPI.INT,
+                               recvbuf, 0, unitsize, MPI.INT, 0);
+
     }
 }
