@@ -9,5 +9,7 @@ public class ScatterGather {
 
         int[] sendbuf = new int[unitsize * size];   // 16 integers
         int[] recvbuf = new int[unitsize];          // each process's chunk
+        int[] finalbuf = new int[unitsize * size];  // gathered result at root
+
     }
 }
