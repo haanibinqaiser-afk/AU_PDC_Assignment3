@@ -25,5 +25,8 @@ public class ScatterGather {
             recvbuf[i] *= 2;
         System.out.println("Rank " + rank + " doubled:  " + java.util.Arrays.toString(recvbuf));
 
+        MPI.COMM_WORLD.Gather(recvbuf, 0, unitsize, MPI.INT,
+                              finalbuf, 0, unitsize, MPI.INT, 0);
+
     }
 }
