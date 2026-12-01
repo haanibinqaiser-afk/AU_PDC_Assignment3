@@ -33,5 +33,6 @@ public class PingPong {
             }
             System.out.println("Process 1: finishing.");
         }
+        MPI.Finalize();
     }
 }
