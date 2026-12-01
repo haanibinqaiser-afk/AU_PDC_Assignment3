@@ -8,5 +8,6 @@ public class ScatterGather {
         final int unitsize = 4;
 
         int[] sendbuf = new int[unitsize * size];   // 16 integers
+        int[] recvbuf = new int[unitsize];          // each process's chunk
     }
 }
