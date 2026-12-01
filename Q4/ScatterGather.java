@@ -14,6 +14,7 @@ public class ScatterGather {
         if (rank == 0) {
             for (int i = 0; i < sendbuf.length; i++)
                 sendbuf[i] = i + 1;
+            System.out.println("Root original array: " + java.util.Arrays.toString(sendbuf));
         }
     }
 }
