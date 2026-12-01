@@ -23,5 +23,7 @@ public class ScatterGather {
         System.out.println("Rank " + rank + " received: " + java.util.Arrays.toString(recvbuf));
         for (int i = 0; i < unitsize; i++)
             recvbuf[i] *= 2;
+        System.out.println("Rank " + rank + " doubled:  " + java.util.Arrays.toString(recvbuf));
+
     }
 }
