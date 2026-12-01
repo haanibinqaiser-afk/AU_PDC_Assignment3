@@ -31,5 +31,6 @@ public class ScatterGather {
         if (rank == 0)
             System.out.println("Root gathered result: " + java.util.Arrays.toString(finalbuf));
 
+        MPI.Finalize();
     }
 }
