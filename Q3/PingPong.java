@@ -24,6 +24,8 @@ public class PingPong {
             }
             System.out.println("Process 0: threshold " + LIMIT + " reached, finishing.");
         } else {
+            while (true) {
+            }
         }
     }
 }
