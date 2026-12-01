@@ -28,5 +28,8 @@ public class ScatterGather {
         MPI.COMM_WORLD.Gather(recvbuf, 0, unitsize, MPI.INT,
                               finalbuf, 0, unitsize, MPI.INT, 0);
 
+        if (rank == 0)
+            System.out.println("Root gathered result: " + java.util.Arrays.toString(finalbuf));
+
     }
 }
