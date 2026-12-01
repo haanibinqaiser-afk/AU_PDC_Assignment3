@@ -25,6 +25,7 @@ public class PingPong {
             System.out.println("Process 0: threshold " + LIMIT + " reached, finishing.");
         } else {
             while (true) {
+                MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, 0);
             }
         }
     }
