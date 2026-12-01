@@ -27,6 +27,7 @@ public class PingPong {
             while (true) {
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, 0);
                 counter[0]++;
+                System.out.println("Process 1 incremented counter to " + counter[0]);
             }
         }
     }
